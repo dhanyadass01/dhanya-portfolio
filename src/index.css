@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-gold: #a38a5d;
+  --color-luxury-black: #080808;
+  --color-luxury-gray-dark: #121212;
+  --color-luxury-border: #222222;
+  --color-luxury-border-focus: #333333;
+}
+
+/* Beautiful Print Media Rule overrides for resume layout */
+@media print {
+  html, body {
+    background: white !important;
+    color: #111111 !important;
+    min-height: auto !important;
+  }
+  header, footer, main, section, #main-app-header, #mobile-drawer-navigator, #resume-modal-wrapper > div:first-child, .print\:hidden {
+    display: none !important;
+  }
+  body * {
+    visibility: hidden;
+  }
+  .print_resume_style, .print_resume_style * {
+    visibility: visible;
+  }
+  .print_resume_style {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: white !important;
+    color: #1a1a1a !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+}
+
+
